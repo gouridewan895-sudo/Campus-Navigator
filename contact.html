@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – CU Navigator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-university"></i>
+      <span>CU Navigator</span>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      
+      <li><a href="events.html">Events</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle Dark Mode">
+        <i class="fas fa-moon" id="darkIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg">
+      <img src="images/background.jpeg" alt="Campus" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-header-content">
+      <h1><i class="fas fa-envelope"></i> Contact Us</h1>
+      <p>We're here to help — reach out anytime!</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+
+    <!-- Contact Info Cards -->
+    <div class="section-title">
+      <h2>Get In Touch</h2>
+      <p>All important numbers and emails in one place</p>
+    </div>
+
+    <div class="contact-cards">
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-phone-alt"></i></div>
+        <h4>Main Office</h4>
+        <p>+91-1762-507777</p>
+        <p>+91-1762-507788</p>
+      </div>
+      <div class="contact-card emergency">
+        <div class="cc-icon"><i class="fas fa-ambulance"></i></div>
+        <h4>Emergency</h4>
+        <p>📞 +91-1762-507911</p>
+        <p>Available 24×7</p>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Security Office</h4>
+        <p>+91-1762-507800</p>
+        <p>Main Gate: Ext. 800</p>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-user-md"></i></div>
+        <h4>Medical Centre</h4>
+        <p>+91-1762-507850</p>
+        <p>Mon–Sat: 8 AM – 8 PM</p>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-envelope-open-text"></i></div>
+        <h4>Admissions Email</h4>
+        <p>admissions@chitkara.edu.in</p>
+        <p>Reply within 24 hours</p>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-laptop-house"></i></div>
+        <h4>IT Support</h4>
+        <p>itsupport@chitkara.edu.in</p>
+        <p>Ext: 900 | Mon–Fri</p>
+      </div>
+    </div>
+
+    <!-- Address & Map Embed -->
+    <div class="contact-main">
+
+      <!-- Address Info -->
+      <div class="address-box">
+        <h3><i class="fas fa-map-marker-alt"></i> University Address</h3>
+        <p>
+          <strong>Chitkara University – Punjab Campus</strong><br/>
+          Chandigarh-Patiala National Highway (NH-64),<br/>
+          Rajpura – 140401,<br/>
+          Punjab, India
+        </p>
+        <hr/>
+        <div class="address-detail">
+          <div><i class="fas fa-phone"></i> <strong>Phone:</strong> +91-1762-507777</div>
+          <div><i class="fas fa-fax"></i> <strong>Fax:</strong> +91-1762-507788</div>
+          <div><i class="fas fa-envelope"></i> <strong>Email:</strong> info@chitkara.edu.in</div>
+          <div><i class="fas fa-globe"></i> <strong>Website:</strong> www.chitkara.edu.in</div>
+        </div>
+        <hr/>
+        <h4><i class="fas fa-exclamation-triangle" style="color:#e74c3c;"></i> Emergency Contacts</h4>
+        <div class="emergency-list">
+          <div class="emg-item"><span>🚨 Emergency Helpline</span><strong>+91-1762-507911</strong></div>
+          <div class="emg-item"><span>🚒 Fire & Safety</span><strong>Ext. 911</strong></div>
+          <div class="emg-item"><span>👮 Security (Gate)</span><strong>+91-1762-507800</strong></div>
+          <div class="emg-item"><span>🏥 Medical Centre</span><strong>+91-1762-507850</strong></div>
+          <div class="emg-item"><span>🚌 Transport Office</span><strong>Ext. 870</strong></div>
+          <div class="emg-item"><span>🏠 Hostel Warden</span><strong>Ext. 880</strong></div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-box">
+        <h3><i class="fas fa-paper-plane"></i> Send Us a Message</h3>
+        <p style="font-size:0.85rem; color:#888; margin-bottom:20px;">
+          This is a frontend demo form — messages are handled locally.
+        </p>
+
+        <div class="form-group">
+          <label for="fname"><i class="fas fa-user"></i> Your Name</label>
+          <input type="text" id="fname" placeholder="e.g. Arjun Sharma" />
+        </div>
+
+        <div class="form-group">
+          <label for="femail"><i class="fas fa-envelope"></i> Email Address</label>
+          <input type="email" id="femail" placeholder="e.g. arjun@chitkara.edu.in" />
+        </div>
+
+        <div class="form-group">
+          <label for="fsubject"><i class="fas fa-tag"></i> Subject</label>
+          <select id="fsubject">
+            <option value="">-- Select Subject --</option>
+            <option>Fee / Scholarship Query</option>
+            <option>Hostel / Accommodation</option>
+            <option>Academic / Timetable Issue</option>
+            <option>Event Registration</option>
+            <option>IT / Portal Issue</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fmessage"><i class="fas fa-comment-alt"></i> Message</label>
+          <textarea id="fmessage" rows="5" placeholder="Type your message here..."></textarea>
+        </div>
+
+        <button class="btn btn-primary" style="width:100%;" onclick="submitForm()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <i class="fas fa-check-circle"></i>
+          <strong>Message sent successfully!</strong><br/>
+          We'll get back to you within 24 hours on your university email.
+        </div>
+      </div>
+    </div>
+
+    <!-- Department Contacts Table -->
+    <div class="dept-contacts">
+      <h3><i class="fas fa-sitemap"></i> Department Contacts</h3>
+      <div class="table-wrap">
+        <table class="room-table">
+          <thead>
+            <tr><th>Department</th><th>HOD</th><th>Email</th><th>Extension</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Computer Science (CSE)</td><td>Dr. Rajesh Kumar</td><td>cse@chitkara.edu.in</td><td>701</td></tr>
+            <tr><td>AI & Machine Learning</td><td>Dr. Priya Sharma</td><td>aiml@chitkara.edu.in</td><td>750</td></tr>
+            <tr><td>Electronics & Comm (ECE)</td><td>Dr. Anil Verma</td><td>ece@chitkara.edu.in</td><td>720</td></tr>
+            <tr><td>Mechanical Engineering</td><td>Dr. Suresh Mehta</td><td>mech@chitkara.edu.in</td><td>600</td></tr>
+            <tr><td>Civil Engineering</td><td>Dr. Kavita Singh</td><td>civil@chitkara.edu.in</td><td>650</td></tr>
+            <tr><td>Business School (MBA)</td><td>Dr. Manish Arora</td><td>mba@chitkara.edu.in</td><td>800</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-university"></i> Chitkara University</h4>
+        <p>Chandigarh-Patiala National Highway,<br/>Rajpura – 140401, Punjab, India</p>
+        <p><i class="fas fa-phone"></i> +91-1762-507777</p>
+        <p><i class="fas fa-envelope"></i> admissions@chitkara.edu.in</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="map.html">Campus Map</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chitkara University Campus Navigator &nbsp;|&nbsp; Made with ❤️ </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Contact form submit handler
+    function submitForm() {
+      const name    = document.getElementById('fname').value.trim();
+      const email   = document.getElementById('femail').value.trim();
+      const subject = document.getElementById('fsubject').value;
+      const msg     = document.getElementById('fmessage').value.trim();
+
+      if(!name || !email || !subject || !msg) {
+        alert('⚠️ Please fill in all fields before submitting.');
+        return;
+      }
+      if(!email.includes('@')) {
+        alert('⚠️ Please enter a valid email address.');
+        return;
+      }
+
+      // Show success message
+      document.getElementById('formSuccess').style.display = 'block';
+      // Clear form
+      document.getElementById('fname').value    = '';
+      document.getElementById('femail').value   = '';
+      document.getElementById('fsubject').value = '';
+      document.getElementById('fmessage').value = '';
+
+      // Hide success after 5 seconds
+      setTimeout(() => {
+        document.getElementById('formSuccess').style.display = 'none';
+      }, 5000);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timetable – CU Navigator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-university"></i>
+      <span>CU Navigator</span>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+  
+      <li><a href="events.html">Events</a></li>
+      <li><a href="timetable.html" class="active">Timetable</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle Dark Mode">
+        <i class="fas fa-moon" id="darkIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg">
+      <img src="images/background.jpeg" alt="Campus" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-header-content">
+      <h1><i class="fas fa-clock"></i> Class Timetable</h1>
+      <p>1st Year B.Tech – Semester 1 – 2025-26</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Timetable</div>
+    </div>
+  </div>
+
+  <!-- TIMETABLE SECTION -->
+  <section class="timetable-section">
+    <div class="section-title">
+      <h2>Weekly Class Schedule</h2>
+      <p>Department: Computer Science Engineering &nbsp;|&nbsp; Batch: 2025–2026 &nbsp;|&nbsp; Section: A</p>
+    </div>
+
+    <!-- Current day highlight info -->
+    <div class="today-banner" id="todayBanner">
+      <i class="fas fa-calendar-day"></i>
+      Today is <strong id="todayName">---</strong>. Your current slot is highlighted below!
+    </div>
+
+    <!-- Scroll hint for mobile -->
+    <p class="scroll-hint"><i class="fas fa-arrows-alt-h"></i> Scroll horizontally on mobile to view full table</p>
+
+    <div class="table-wrap">
+      <table class="timetable">
+        <thead>
+          <tr>
+            <th>Time Slot</th>
+            <th colspan="2" class="day-monday">4:10 p.m. to 5:50 p.m.</th>
+            <th colspan="2" class="day-tuesday">5:50 p.m. to 7:30 p.m.</th>
+            <th class="day-wednesday">7:30 p.m. to 7:50 p.m.</th>
+            <th colspan="2" class="day-wednesday">7:50 p.m. to 9:20 p.m.</th>
+            
+            
+          </tr>
+        </thead>
+        <tbody>
+
+          <tr>
+            <td  class="time-cell">MONDAY</td>
+            <td  colspan="2" class="sub math">DET<br/><small>LH-06</small></td>
+            <td  colspan="2" class="sub physics">MCP<br/><small>LH-06</small></td>
+            <td rowspan="10" class="sub physics">BREAK</td>
+            <td  colspan="2" class="sub prog">C PROGRAMMING<br/><small>LH-06</small></td>
+            
+            
+        
+          </tr>
+          <tr>
+            <td  class="time-cell">TUESDAY</td>
+            <td  colspan="2" class="sub math">FEE<br/><small>LH-06</small></td>
+            <td  colspan="2" class="sub physics"><br/></td>
+            
+            <td  colspan="2" class="sub prog"> OSLF<br/><small>LH-06</small></td>
+            
+            
+        
+          </tr>
+
+          
+
+           <tr>
+            <td  class="time-cell">WEDNESDAY</td>
+            <td  colspan="2" class="sub math">C PROGRAMMING LAB<br/><small>LH-06</small></td>
+            <td  colspan="2" class="sub physics">OSLF<br/><small>LH-06</small></td>
+            
+            <td  colspan="2" class="sub prog"><br/></td>
+            
+            
+        
+          </tr>
+
+           <tr>
+            <td  class="time-cell">THURSDAY</td>
+            <td  colspan="2" class="sub math">DET<br/><small>LH-06</small></td>
+            <td  colspan="2" class="sub physics"><br/></td>
+            
+            <td  colspan="2" class="sub prog">MCP LAB<br/><small>LH-06</small></td>
+            
+            
+        
+          </tr>
+          <tr>
+            <td  class="time-cell">FRIDAY</td>
+            <td  colspan="2" class="sub math"><br/></td>
+            <td  colspan="2" class="sub physics">FEE<br/><small>LH-06</small></td>
+            
+            <td  colspan="2" class="sub prog">C PROGRAMMING<br/><small>LH-06</small></td>
+            
+            
+        
+          </tr>
+         <!-- Room Reference Table -->
+    <div class="room-ref">
+      <h3><i class="fas fa-door-open"></i> Room Reference</h3>
+      <div class="table-wrap">
+        <table class="room-table">
+          <thead>
+            <tr><th>Room Code</th><th>Capacity</th></tr>
+          </thead>
+          
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-university"></i> Chitkara University</h4>
+        <p>Chandigarh-Patiala National Highway,<br/>Rajpura – 140401, Punjab, India</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="departments.html">Departments</a></li>
+          
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chitkara University Campus Navigator &nbsp;|&nbsp; Made with ❤️ </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Highlight today's column in timetable
+    const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    const today = new Date().getDay();
+    const todayName = days[today];
+
+    document.getElementById('todayName').textContent = todayName;
+
+    
+
+    if(dayClassMap[todayName]) {
+      const cells = document.querySelectorAll('.' + dayClassMap[todayName]);
+      cells.forEach(c => c.classList.add('today-highlight'));
+    }
+  </script>
+</body>
+</html>

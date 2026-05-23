@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Events – CU Navigator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-university"></i>
+      <span>CU Navigator</span>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+    
+      <li><a href="events.html" class="active">Events</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle Dark Mode">
+        <i class="fas fa-moon" id="darkIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg">
+      <img src="images/background.jpeg" alt="Campus" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-header-content">
+      <h1><i class="fas fa-calendar-alt"></i> Campus Events</h1>
+      <p>Don't miss out — register for upcoming events!</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Events</div>
+    </div>
+  </div>
+
+  <!-- COUNTDOWN TIMER -->
+  <section class="countdown-section">
+    <div class="countdown-wrapper">
+      <h2><i class="fas fa-rocket"></i> Next Big Event: <span class="event-name-label">Tech Fest – Chitkara Utsav</span></h2>
+      <p>Counting down to the biggest tech celebration of the year!</p>
+      <div class="countdown-timer">
+        <div class="count-block">
+          <span id="cntDays">00</span>
+          <small>Days</small>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-block">
+          <span id="cntHours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-block">
+          <span id="cntMins">00</span>
+          <small>Minutes</small>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-block">
+          <span id="cntSecs">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS GRID -->
+  <section class="events-section">
+    <div class="section-title">
+      <h2>Upcoming Events 2025</h2>
+      <p>Something exciting is always happening at Chitkara</p>
+    </div>
+
+    <div class="events-grid">
+
+      <!-- Tech Fest -->
+      <div class="event-card">
+        <div class="event-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&auto=format&fit=crop&q=80"
+            alt="Tech Fest"
+          />
+          <div class="event-category tech">Tech</div>
+        </div>
+        <div class="event-body">
+          <div class="event-date"><i class="fas fa-calendar"></i> December 5–7, 2025</div>
+          <h3>Tech Fest – Chitkara Utsav</h3>
+          <p>Annual technology festival featuring hackathons, robotics competition, coding challenges, project expo, and guest lectures from top industry leaders.</p>
+          <div class="event-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Main Auditorium</span>
+            <span><i class="fas fa-users"></i> 2000+ Expected</span>
+          </div>
+          <button class="btn btn-primary event-btn" onclick="registerEvent('Tech Fest – Chitkara Utsav')">
+            <i class="fas fa-ticket-alt"></i> Register Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Cultural Fest -->
+      <div class="event-card">
+        <div class="event-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&auto=format&fit=crop&q=80"
+            alt="Cultural Fest"
+          />
+          <div class="event-category cultural">Cultural</div>
+        </div>
+        <div class="event-body">
+          <div class="event-date"><i class="fas fa-calendar"></i> January 15–17, 2026</div>
+          <h3>Cultural Fest – Rang De Chitkara</h3>
+          <p>Celebrate art, music, dance, and drama! Participate in solo or group performances, fashion show, debate, and various cultural competitions.</p>
+          <div class="event-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Open Ground</span>
+            <span><i class="fas fa-users"></i> 3000+ Expected</span>
+          </div>
+          <button class="btn btn-primary event-btn" onclick="registerEvent('Cultural Fest – Rang De Chitkara')">
+            <i class="fas fa-ticket-alt"></i> Register Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Sports Meet -->
+      <div class="event-card">
+        <div class="event-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&auto=format&fit=crop&q=80"
+            alt="Sports Meet"
+          />
+          <div class="event-category sports">Sports</div>
+        </div>
+        <div class="event-body">
+          <div class="event-date"><i class="fas fa-calendar"></i> November 20–25, 2025</div>
+          <h3>Annual Sports Meet 2025</h3>
+          <p>Inter-department sports tournament with cricket, football, basketball, badminton, athletics, and swimming. Represent your department and win trophies!</p>
+          <div class="event-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Sports Complex</span>
+            <span><i class="fas fa-users"></i> All Students</span>
+          </div>
+          <button class="btn btn-primary event-btn" onclick="registerEvent('Annual Sports Meet 2025')">
+            <i class="fas fa-ticket-alt"></i> Register Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Workshop Seminar -->
+      <div class="event-card">
+        <div class="event-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&auto=format&fit=crop&q=80"
+            alt="Workshop"
+          />
+          <div class="event-category workshop">Workshop</div>
+        </div>
+        <div class="event-body">
+          <div class="event-date"><i class="fas fa-calendar"></i> November 10, 2025</div>
+          <h3>Industry Workshop & Seminar</h3>
+          <p>One-day workshop on Machine Learning, Cloud Computing, and Web Development by industry experts from Google, Microsoft, and Amazon.</p>
+          <div class="event-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Seminar Hall, Block A</span>
+            <span><i class="fas fa-users"></i> Limited Seats: 200</span>
+          </div>
+          <button class="btn btn-primary event-btn" onclick="registerEvent('Industry Workshop & Seminar')">
+            <i class="fas fa-ticket-alt"></i> Register Now
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PAST EVENTS -->
+  <section class="past-events">
+    <div class="section-title">
+      <h2>Past Events Highlights</h2>
+      <p>Relive the memories!</p>
+    </div>
+    <div class="past-grid">
+      <div class="past-item">
+        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400&auto=format&fit=crop&q=80" alt="Hackathon"/>
+        <div class="past-overlay"><span>Hackathon 2024</span></div>
+      </div>
+      <div class="past-item">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&auto=format&fit=crop&q=80" alt="Sports"/>
+        <div class="past-overlay"><span>Sports Meet 2024</span></div>
+      </div>
+      <div class="past-item">
+        <img src="https://images.unsplash.com/photo-1429514513361-8fa32282fd5f?w=400&auto=format&fit=crop&q=80" alt="Cultural"/>
+        <div class="past-overlay"><span>Cultural Fest 2024</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-university"></i> Chitkara University</h4>
+        <p>Chandigarh-Patiala National Highway,<br/>Rajpura – 140401, Punjab, India</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="departments.html">Departments</a></li>
+          
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chitkara University Campus Navigator &nbsp;|&nbsp; Made with ❤️ </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // ===== COUNTDOWN TIMER =====
+    // Target: Tech Fest Dec 5, 2025
+    const eventDate = new Date("December 5, 2025 09:00:00").getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = eventDate - now;
+
+      if (diff <= 0) {
+        document.querySelector('.countdown-timer').innerHTML = '<h3 style="color:#FFD700;">🎉 Event is Live Now!</h3>';
+        return;
+      }
+
+      const days    = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours   = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins    = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs    = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById('cntDays').textContent  = String(days).padStart(2,'0');
+      document.getElementById('cntHours').textContent = String(hours).padStart(2,'0');
+      document.getElementById('cntMins').textContent  = String(mins).padStart(2,'0');
+      document.getElementById('cntSecs').textContent  = String(secs).padStart(2,'0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Register button
+    function registerEvent(eventName) {
+      alert(`✅ You've successfully registered for:\n"${eventName}"\n\nA confirmation will be sent to your university email.\nCheck your inbox!`);
+    }
+  </script>
+</body>
+</html>

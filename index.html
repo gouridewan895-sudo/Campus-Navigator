@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chitkara University – Campus Navigator</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-university"></i>
+      <span>CU Navigator</span>
+    </div>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <!-- Dark mode toggle -->
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle Dark Mode">
+        <i class="fas fa-moon" id="darkIcon"></i>
+      </button>
+      <!-- Search bar -->
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchSite()"/>
+        <i class="fas fa-search"></i>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HERO SECTION ====== -->
+  <header class="hero">
+    
+    <div class="hero-bg">
+      <img
+        src="C:\Users\Lenovo\OneDrive\Documents\project images\background.jpeg"
+        alt="Chitkara University Campus"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Live clock -->
+      <div class="live-clock" id="liveClock">--:-- --</div>
+      <div class="live-date" id="liveDate">---</div>
+
+      <h1>Welcome to <span>Chitkara University</span></h1>
+      <p>Your digital guide to explore, discover, and navigate the campus — built with ❤️ </p>
+
+      <div class="hero-btns">
+        
+        </a>
+        <a href="departments.html" class="btn btn-outline">
+          <i class="fas fa-building"></i> View Departments
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll down arrow -->
+    <div class="scroll-down" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </header>
+
+  <!-- ====== QUICK STATS ====== -->
+  <section class="stats-bar">
+    <div class="stat">
+      <i class="fas fa-users"></i>
+      <div><span class="stat-num">15,000+</span><br/><small>Students</small></div>
+    </div>
+    <div class="stat">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <div><span class="stat-num">1,200+</span><br/><small>Faculty</small></div>
+    </div>
+    <div class="stat">
+      <i class="fas fa-book-open"></i>
+      <div><span class="stat-num">50+</span><br/><small>Programs</small></div>
+    </div>
+    <div class="stat">
+      <i class="fas fa-trophy"></i>
+      <div><span class="stat-num">25+</span><br/><small>Years of Excellence</small></div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES SECTION ====== -->
+  <section class="features" id="features">
+    <div class="section-title">
+      <h2>What Can You Do Here?</h2>
+      <p>Everything a fresher needs — all in one place.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" onclick="location.href='map.html'">
+        <div class="feature-icon"><i class="fas fa-map"></i></div>
+        <h3>Campus Map</h3>
+        <p>Find your way around — Library, Cafeteria, Hostels and more with interactive clickable locations.</p>
+      </div>
+      <div class="feature-card" onclick="location.href='departments.html'">
+        <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Departments</h3>
+        <p>Explore all departments — CSE, AI&ML, ECE, Mechanical, Civil, and Business School.</p>
+      </div>
+      <div class="feature-card" onclick="location.href='events.html'">
+        <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+        <h3>Events</h3>
+        <p>Stay updated on Tech Fest, Cultural Fest, Sports Meet and other exciting campus events.</p>
+      </div>
+      <div class="feature-card" onclick="location.href='timetable.html'">
+        <div class="feature-icon"><i class="fas fa-clock"></i></div>
+        <h3>Timetable</h3>
+        <p>Check your 1st year BTech class schedule with subjects, timings and room numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NOTICE BOARD ====== -->
+  <section class="notice-board">
+    <div class="section-title">
+      <h2><i class="fas fa-bullhorn"></i> Notice Board</h2>
+      <p>Latest updates from the university</p>
+    </div>
+    <div class="notices">
+      <div class="notice-item"><span class="badge new">New</span> Mid-semester exams scheduled from 1st June 2026.</div>
+      <div class="notice-item"><span class="badge">Event</span> Tech Fest "Chitkara Utsav" registrations are now open!</div>
+      <div class="notice-item"><span class="badge">Sports</span> Annual Sports Meet starts 31st May 2025 — register now.</div>
+      <div class="notice-item"><span class="badge new">New</span> Library now open on Sundays from 10 AM – 4 PM.</div>
+      <div class="notice-item"><span class="badge">Admin</span> Fee submission last date: 30th June 2025.</div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-university"></i> Chitkara University</h4>
+        <p>Chandigarh-Patiala National Highway,<br/>Rajpura – 140401, Punjab, India</p>
+        <p><i class="fas fa-phone"></i> +91-1762-507777</p>
+        <p><i class="fas fa-envelope"></i> admissions@chitkara.edu.in</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="departments.html">Departments</a></li>
+        
+          <li><a href="events.html">Events</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p style="margin-top:12px; font-size:0.85rem;">Follow us for latest updates and campus news!</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chitkara University Campus Navigator &nbsp;|&nbsp; Made By Gouri Dewan</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Departments – CU Navigator</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fas fa-university"></i>
+      <span>CU Navigator</span>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="departments.html" class="active">Departments</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="dark-toggle" onclick="toggleDark()" title="Toggle Dark Mode">
+        <i class="fas fa-moon" id="darkIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-bg">
+      <img src="C:\Users\Lenovo\OneDrive\Documents\project images\background.jpeg" alt="Campus" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-header-content">
+      <h1><i class="fas fa-graduation-cap"></i> Departments</h1>
+      <p>Explore all academic departments at Chitkara University</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Departments</div>
+    </div>
+  </div>
+
+  <!-- DEPARTMENTS SECTION -->
+  <section class="dept-section">
+    <div class="section-title">
+      <h2>Our Academic Departments</h2>
+      <p>World-class education across diverse engineering and management disciplines</p>
+    </div>
+
+    <div class="dept-grid">
+
+      <!-- CSE -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <!-- Turing Block = CSE -->
+          <img
+            src="images/TG.jpeg"
+            alt="CSE Department – Turing Block"
+          />
+          <div class="dept-badge">Turing Block</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon cse"><i class="fas fa-laptop-code"></i></div>
+          <h3>Computer Science Engineering</h3>
+          <p>Learn programming, algorithms, software development, databases, and computer networks. One of the most popular departments with 2000+ students.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Rajesh Kumar</span>
+            <span><i class="fas fa-map-pin"></i> Turing Block, Floor 1–3</span>
+          </div>
+          <div class="dept-tags">
+            <span>Python</span><span>Java</span><span>DBMS</span><span>OS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & ML -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <!-- Martin Luther Block = AI & ML -->
+          <img
+            src="images/MARTIN LUTHER.png"
+            alt="AI & ML – Martin Luther Block"
+          />
+          <div class="dept-badge">Martin Luther Block</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon aiml"><i class="fas fa-brain"></i></div>
+          <h3>Artificial Intelligence & ML</h3>
+          <p>Dive deep into machine learning, deep learning, neural networks, computer vision, and NLP. The future of technology starts here.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Priya Sharma</span>
+            <span><i class="fas fa-map-pin"></i> Martin Luther Block, Floor 2–4</span>
+          </div>
+          <div class="dept-tags">
+            <span>TensorFlow</span><span>PyTorch</span><span>NLP</span><span>CV</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ECE -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <!-- Edison Block = ECE -->
+          <img
+            src="images/EDISON.jpeg"
+            alt="ECE – Edison Block"
+          />
+          <div class="dept-badge">Edison Block</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon ece"><i class="fas fa-microchip"></i></div>
+          <h3>Electronics & Communication</h3>
+          <p>Master circuit design, signal processing, VLSI, embedded systems, and wireless communication in state-of-the-art labs.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Anil Verma</span>
+            <span><i class="fas fa-map-pin"></i> Edison Block, Floor 1–3</span>
+          </div>
+          <div class="dept-tags">
+            <span>VLSI</span><span>Arduino</span><span>MATLAB</span><span>RF</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mechanical -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <img
+            src="IMAGES/NEWTON.png"
+            alt="Mechanical Engineering"
+          />
+          <div class="dept-badge">Newton Block</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon mech"><i class="fas fa-cogs"></i></div>
+          <h3>Mechanical Engineering</h3>
+          <p>Explore thermodynamics, fluid mechanics, manufacturing processes, and CAD/CAM design. Hands-on learning with workshops and labs.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Suresh Mehta</span>
+            <span><i class="fas fa-map-pin"></i> Newton Block, Floor 1–2</span>
+          </div>
+          <div class="dept-tags">
+            <span>AutoCAD</span><span>SolidWorks</span><span>CFD</span><span>CNC</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pharmacy -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <img
+            src="images/PY.png"
+            alt="Pharmacy"
+          />
+          <div class="dept-badge">Pharmacy Block</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon civil"><i class="fas fa-hard-hat"></i></div>
+          <h3>Pharmacy</h3>
+          <p>Chitkara builds not just Pharmacists , but confident proffesional ready to create and make a difference in society.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Kavita Singh</span>
+            <span><i class="fas fa-map-pin"></i> Pharmacy Block, Floor 1–2</span>
+          </div>
+          <div class="dept-tags">
+            <span>AutoCAD</span><span>STAAD Pro</span><span>GIS</span><span>SAP</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Business School -->
+      <div class="dept-card">
+        <div class="dept-img-wrap">
+          <img
+            src="images/RF.png"
+            alt="Business School"
+          />
+          <div class="dept-badge">Innovation Hub</div>
+        </div>
+        <div class="dept-body">
+          <div class="dept-icon bba"><i class="fas fa-briefcase"></i></div>
+          <h3>Business School (MBA/BBA)</h3>
+          <p>Develop business acumen with marketing, finance, human resources, and entrepreneurship. Industry mentors and live projects included.</p>
+          <div class="dept-info">
+            <span><i class="fas fa-user-tie"></i> HOD: Dr. Manish Arora</span>
+            <span><i class="fas fa-map-pin"></i> Innovation Hub, Floor 1–3</span>
+          </div>
+          <div class="dept-tags">
+            <span>Marketing</span><span>Finance</span><span>HR</span><span>Strategy</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end dept-grid -->
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-university"></i> Chitkara University</h4>
+        <p>Chandigarh-Patiala National Highway,<br/>Rajpura – 140401, Punjab, India</p>
+        <p><i class="fas fa-phone"></i> +91-1762-507777</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          
+          <li><a href="events.html">Events</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chitkara University Campus Navigator &nbsp;|&nbsp; Made with ❤️ </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
